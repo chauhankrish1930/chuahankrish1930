@@ -1,4 +1,7 @@
- # Hi 👋, I'm Krish
+<!-- banner image -->
+<img src="./banner.jpg" alt="Banner Image" width="100%" />
+
+# Hi 👋, I'm Krish
 
 🚀 Passionate Developer | 💻 Tech Enthusiast | 🌱 Lifelong Learner  
 
@@ -24,7 +27,7 @@
 
 ## 📊 GitHub Stats
 
-![Krish's GitHub stats](https://github-readme-stats.vercel.app/api?username=chuahankrish1930&show_icons=true&theme=tokyonight)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=chuahankrish1930&show_icons=true&theme=tokyonight)
 
 ---
 
